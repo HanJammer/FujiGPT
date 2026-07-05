@@ -10,7 +10,7 @@ with **ollama**, **LM Studio**, **llama.cpp server**, **OpenRouter**,
 
 Tested on real hardware: stock 130XE and 800XL with GTIA2RGB FPGA companion board.
 
-[![YouTube presentation](https://img.youtube.com/vi/eMSXq7p_vbI)/0.jpg)](https://youtube.com/shorts/eMSXq7p_vbI)]
+[YouTube presentation](https://youtube.com/shorts/eMSXq7p_vbI)
 
 ---
 
